@@ -1,1 +1,6 @@
-Welcome to the ZR_KDM wiki!
+Bienvenido a la raíz de la wiki. 
+
+Tabla de contenidos:
+
+* foo
+* bar
