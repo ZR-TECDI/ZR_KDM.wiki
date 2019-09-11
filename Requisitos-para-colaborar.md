@@ -14,7 +14,7 @@ Bien, si aún sigues acá es porque ya quieres meter manos en la obra, vamos a n
 **Opcionales**:
 * [Python](https://www.python.org/downloads/):
     Python es un lenguaje de programación muy versátil y fácil de aprender. Algunas herramientas del proyecto ocupan Python, si quieres colaborar en esas tendrías que instalar el lenguaje en tu computadora.
-* Extensiones para vscode. Estas extensiones te ayudarán a corregir tu código en tiempo real y están diseñadas para ser usadas con SQF, el lenguaje de programación de Arma3.
+* [Extensiones para vscode](https://github.com/ZR-TECDI/ZR_KDM/wiki/Extensiones-para-vscode): Estas extensiones te ayudarán a corregir tu código en tiempo real y están diseñadas para ser usadas con SQF, el lenguaje de programación de Arma3.
 
 **Por último**:
 * [Registrar cuenta en Github.com](https://github.com/join?source=header-home):
